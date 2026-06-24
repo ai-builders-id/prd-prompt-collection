@@ -1,26 +1,26 @@
 
 PRD Template:
-# PRD: [Product Name] - [Short Value Summary]
+# PRD: {{Product Name}} - {{Short Value Summary}}
 **Project:** ...
 **Aesthetic:** ...
 
 ## Core Layout
-... (primary/secondary view structure)
+... {{primary/secondary view structure}}
 
 ## Data Structure (Mock Only)
-... (TypeScript schemas)
+... {{TypeScript schemas}}
 
 ## Implementation Details
-... (stack, libs)
+... {{stack, libs}}
 
 ## Styling & Theming
-... (palette, typography, spacing)
+... {{palette, typography, spacing}}
 
 ## UI Components Specification
-... (ASCII specs + notes)
+... {{ASCII specs + notes}}
 
 ## Interactions & States
-... (flows, animations, empty states)
+... {{flows, animations, empty states)}}
 
 ## Language & Localization
 ...
